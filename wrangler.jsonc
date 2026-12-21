@@ -1,0 +1,10 @@
+// oupos.app is served by the Worker "oupos-site" (static assets only).
+// Workers Builds: build command "sh build.sh", deploy command "npx wrangler deploy".
+// Only dist/ is published, so .git and internal *.md notes never go live.
+{
+  "name": "oupos-site",
+  "compatibility_date": "2026-10-19",
+  "assets": {
+    "directory": "./dist"
+  }
+}
