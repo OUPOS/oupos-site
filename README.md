@@ -101,7 +101,7 @@ const SITE_LINKS = {
 
 ## 部署方式
 
-- **Cloudflare Pages**：Build command 填 `sh build.sh`，Build output directory 填 `dist`。`build.sh` 只把公開網頁檔（HTML/CSS/JS/圖片/robots/sitemap/llms.txt）複製到 `dist/`。**不可把輸出目錄設為根目錄**，否則 `.git/` 與內部 `.md` 文件會被公開。Cloudflare Pages 的 extensionless HTML 行為可提供 `/pricing`、`/faq`、`/privacy`、`/terms`。
+- **Cloudflare Workers（正式站 `oupos.app`）**：由 Worker `oupos-site` 提供。推送到 `main` 會自動建置並上線：Build command `sh build.sh`，Deploy command `npx wrangler deploy`，設定在 `wrangler.jsonc`。`build.sh` 只把公開網頁檔複製到 `dist/`，**不可改成發布根目錄**，否則 `.git/` 與內部 `.md` 文件會被公開。舊網址的轉址寫在 `_redirects`。
 - **Nginx**：把檔案放入站點的 `root` 目錄，並在 `location /` 設定 `try_files $uri $uri.html $uri/ =404;` 以支援乾淨網址。部署前用 `nginx -t` 驗證設定，營業中應慎選重新載入的時機。
 
 本地測試：
