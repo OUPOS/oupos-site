@@ -1,0 +1,16 @@
+# Addresses from the old WordPress site that Google and old links still use
+/download https://support.oupos.app/article/installation 301
+/download/ https://support.oupos.app/article/installation 301
+/Pro /pricing 301
+/Pro/ /pricing 301
+/pro /pricing 301
+/pro/ /pricing 301
+/news / 301
+/news/ / 301
+# Trailing slash: permanent (the platform default is a temporary 307)
+/pricing/ /pricing 301
+/faq/ /faq 301
+/privacy/ /privacy 301
+/terms/ /terms 301
+/oupos-privacy/ /oupos-privacy 301
+/oupos-support/ /oupos-support 301
