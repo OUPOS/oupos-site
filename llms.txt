@@ -9,8 +9,8 @@
 - 操作展示：https://oupos.app/#cinema
 - 功能：https://oupos.app/#features
 - 常見問題 FAQ：https://oupos.app/faq
-- 隱私權政策：https://oupos.app/privacy
-- 服務條款：https://oupos.app/terms
+- 隱私權政策：https://support.oupos.app/article/privacy
+- 服務條款：https://support.oupos.app/article/terms
 - 客服 Email：support@oupos.app
 - LINE 官方帳號：@183fjvbn（https://line.me/R/ti/p/%40183fjvbn）
 

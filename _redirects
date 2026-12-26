@@ -10,7 +10,12 @@
 # Trailing slash: permanent (the platform default is a temporary 307)
 /pricing/ /pricing 301
 /faq/ /faq 301
-/privacy/ /privacy 301
-/terms/ /terms 301
+# One privacy policy and one set of terms, on the support site
+/privacy https://support.oupos.app/article/privacy 301
+/privacy/ https://support.oupos.app/article/privacy 301
+/privacy.html https://support.oupos.app/article/privacy 301
+/terms https://support.oupos.app/article/terms 301
+/terms/ https://support.oupos.app/article/terms 301
+/terms.html https://support.oupos.app/article/terms 301
 /oupos-privacy/ /oupos-privacy 301
 /oupos-support/ /oupos-support 301

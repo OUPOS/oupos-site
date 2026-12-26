@@ -52,8 +52,8 @@ OUPOS-website/
 - 報價方案 `https://oupos.app/pricing`
 - FAQ `https://oupos.app/faq`
 - 聯絡 Email `support@oupos.app`；LINE 官方帳號 `@183fjvbn`（`https://line.me/R/ti/p/%40183fjvbn`）
-- 隱私權政策 `https://oupos.app/privacy`
-- 服務條款 `https://oupos.app/terms`
+- 隱私權政策 `https://support.oupos.app/article/privacy`（`/privacy` 301 轉址，內容在 OUPOS/support）
+- 服務條款 `https://support.oupos.app/article/terms`（`/terms` 301 轉址，內容在 OUPOS/support）
 - Sitemap `https://oupos.app/sitemap.xml`
 - robots `https://oupos.app/robots.txt`
 - llms 資訊 `https://oupos.app/llms.txt`
