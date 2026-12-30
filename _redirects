@@ -17,5 +17,10 @@
 /terms https://support.oupos.app/article/terms 301
 /terms/ https://support.oupos.app/article/terms 301
 /terms.html https://support.oupos.app/article/terms 301
-/oupos-privacy/ /oupos-privacy 301
-/oupos-support/ /oupos-support 301
+# Pages of the old standalone edition
+/oupos-support https://support.oupos.app/ 301
+/oupos-support/ https://support.oupos.app/ 301
+/oupos-support.html https://support.oupos.app/ 301
+/oupos-privacy https://support.oupos.app/article/privacy 301
+/oupos-privacy/ https://support.oupos.app/article/privacy 301
+/oupos-privacy.html https://support.oupos.app/article/privacy 301
