@@ -4,7 +4,7 @@
 
 ## 官方資訊
 - 官方網站：https://oupos.app/
-- 方案比較：https://oupos.app/pricing
+- 方案：https://oupos.app/pricing
 - 常見問題：https://oupos.app/faq
 - 使用說明：https://support.oupos.app
 - 隱私權政策：https://support.oupos.app/article/privacy
@@ -13,6 +13,6 @@
 - LINE 官方帳號：@183fjvbn（https://line.me/R/ti/p/%40183fjvbn）
 
 ## 方案
-- Plus：iPad 點餐與結帳、收班對帳、菜單與庫存、多台 iPad 與出單機、手機看報表、設備設定、操作教學與客服。
-- Pro：Plus 的所有功能，加上桌邊 QR code 點餐、線上外帶與外送、會員、點數與優惠券。
-- 兩種方案都需要網路，都可以加購 LINE Pay。費用請用 LINE 或 Email 詢問。
+- 只有一個方案 Premium，一個月 NT$299，包含全部功能。
+- 功能：iPad 點餐與結帳、收班對帳、菜單與庫存、多台 iPad 與出單機、桌邊 QR code 點餐、線上外帶、外送與預約單、LINE Pay、會員、點數與優惠券、手機看報表、設備設定、操作教學與客服。
+- 需要網路。iPad、出單機和 LINE Pay 的手續費不在月費內。
