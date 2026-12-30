@@ -15,7 +15,7 @@ OUPOS-website/
 ├── pricing.html        # /pricing 獨立報價方案頁
 ├── faq.html            # /faq 獨立常見問題頁
 ├── pos-demo.css        # iPad POS 示範介面
-├── app.js              # 六階段捲動展示與操作畫面
+├── site.js              # 六階段捲動展示與操作畫面
 ├── legal.css           # 隱私與服務條款共用樣式
 ├── privacy.html        # /privacy
 ├── terms.html          # /terms
@@ -84,7 +84,7 @@ OUPOS-website/
 
 ## 下載連結
 
-`app.js` 頂端的 `SITE_LINKS` 尚需填入你自己的真實網址：
+`site.js` 頂端的 `SITE_LINKS` 尚需填入你自己的真實網址：
 
 ```js
 const SITE_LINKS = {
@@ -151,7 +151,7 @@ python3 -m http.server 8080
 - FAQ 獨立頁：白色產品介紹首屏、淺灰背景的 15 題分組展開、深色產品展示、白色聯絡區。
 - 報價獨立頁：大標題與真實 POS 展示、免費／Plus／Pro 三方案、功能比較、模組加購、深色收尾及聯絡資訊。
 - 保留 **OUPOS 原品牌主題藍 `#8EAFCA`、重點藍 `#7E9FBC`、品牌橘 `#FF8A45`**。深藍 `#405C74` 用於小型文字連結，改善白底上的對比。Apple 規範中 `#0066CC` 不取代 OUPOS 品牌。
-- `apple-ui.css` 在各頁原有 CSS 之後載入。未變動 `app.js` 的操作邏輯及六張 POS 展示圖。
+- `apple-ui.css` 在各頁原有 CSS 之後載入。未變動 `site.js` 的操作邏輯及六張 POS 展示圖。
 - 已在 Chromium 桌機及手機模擬 viewport 測試首頁、FAQ、報價、隱私與服務條款；**仍建議在 iPhone Safari 上實際驗證**。
 
 本次改動屬於原始碼與視覺實作更新，沒有直接部署到你的 Cloudflare Pages。

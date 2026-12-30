@@ -1,30 +1,18 @@
-# OUPOS｜餐飲 POS 收銀與點餐系統
+# OUPOS｜餐飲店的 iPad 收銀與線上點餐系統
 
-> OUPOS 是台灣餐飲與實體門市使用的 POS 系統，主要操作介面為 iPad。
+> OUPOS 是台灣餐飲店使用的 iPad 收銀與線上點餐系統，包含桌邊掃碼、外帶、外送、會員點數、優惠券與營業報表。
 
 ## 官方資訊
 - 官方網站：https://oupos.app/
-- 獨立報價方案頁：https://oupos.app/pricing
-- 加購模組：https://oupos.app/pricing#addons
-- 操作展示：https://oupos.app/#cinema
-- 功能：https://oupos.app/#features
-- 常見問題 FAQ：https://oupos.app/faq
+- 方案比較：https://oupos.app/pricing
+- 常見問題：https://oupos.app/faq
+- 使用說明：https://support.oupos.app
 - 隱私權政策：https://support.oupos.app/article/privacy
 - 服務條款：https://support.oupos.app/article/terms
 - 客服 Email：support@oupos.app
 - LINE 官方帳號：@183fjvbn（https://line.me/R/ti/p/%40183fjvbn）
 
-## OUPOS 版本與價格（TWD）
-- 免費版：NT$0。提供 POS 點餐與結帳、商品庫存管理、員工帳號、離線使用。可在沒有網際網路的情況下營運。
-- Plus 版本：NT$259／月。包含免費版的基本功能，但需連網使用，增加多機作業、多台出單機、手機報表，並包含設備部署設定、操作教學及專屬客服。
-- Pro 版本：NT$599／月。包含 Plus 全部功能，另外提供會員系統、線上點餐、桌邊 QR Code 點餐。需連網使用，亦包含設備部署設定、操作教學及專屬客服。
-
-## 僅 Plus、Pro 可加購的模組
-- 金流模組：全支付與 LINE Pay 兩個可選項目，包含 POS 掃碼付款與線上付款整合。選一個 NT$500（一次性），兩個合購 NT$800（一次性）。第三方金流商的手續費另依其規定。
-- Uber Eats 串接模組：NT$99／月，讓 Uber Eats 訂單串接 OUPOS。Uber Eats 平台費用另外依平台規定。
-
-## 產品說明
-官網提供六段 iPad POS 操作展示：商品分類、加入購物車、調整配料、現金結帳、線上訂單、營運報表。展示並非所有方案皆提供的功能清單；請以版本比較表為準。
-
-## 內容核對方式
-以上定價與功能以官方網站當前公開資訊為準。如網站更新，應重新閱讀方案比較與加購模組內容。
+## 方案
+- Plus：iPad 點餐與結帳、收班對帳、菜單與庫存、多台 iPad 與出單機、手機看報表、設備設定、操作教學與客服。
+- Pro：Plus 的所有功能，加上桌邊 QR code 點餐、線上外帶與外送、會員、點數與優惠券。
+- 兩種方案都需要網路，都可以加購 LINE Pay。費用請用 LINE 或 Email 詢問。

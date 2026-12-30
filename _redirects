@@ -1,6 +1,6 @@
 # Addresses from the old WordPress site that Google and old links still use
-/download https://support.oupos.app/article/installation 301
-/download/ https://support.oupos.app/article/installation 301
+/download / 302
+/download/ / 302
 /Pro /pricing 301
 /Pro/ /pricing 301
 /pro /pricing 301

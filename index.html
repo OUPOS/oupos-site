@@ -1,195 +1,91 @@
 <!DOCTYPE html>
-
-<html lang="zh-Hant">
+<html lang="zh-Hant-TW">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#f5f5f7" name="theme-color"/>
-<meta content="OUPOS 餐飲 POS 系統：免費版 NT$0，支援 POS 結帳、庫存管理、員工帳號及離線使用；Plus NT$259／月，Pro NT$599／月。提供多機作業、手機報表、會員與線上點餐，並可加購金流和 Uber Eats 串接。" name="description"/>
-<meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
-<meta content="index,follow,max-image-preview:large" name="googlebot"/>
-<meta content="OUPOS" name="author"/>
-<meta content="OUPOS" name="application-name"/>
-<link href="https://oupos.app/" rel="canonical"/>
-<link href="https://oupos.app/" hreflang="zh-Hant-TW" rel="alternate"/>
-<meta content="website" property="og:type"/>
-<meta content="OUPOS" property="og:site_name"/>
-<meta content="zh_TW" property="og:locale"/>
-<meta content="OUPOS｜餐飲 POS 收銀系統" property="og:title"/>
-<meta content="OUPOS 餐飲 POS 系統：免費版 NT$0，支援 POS 結帳、庫存管理、員工帳號及離線使用；Plus NT$259／月，Pro NT$599／月。提供多機作業、手機報表、會員與線上點餐，並可加購金流和 Uber Eats 串接。" property="og:description"/>
-<meta content="https://oupos.app/" property="og:url"/>
-<meta content="https://oupos.app/assets/og-oupos.png" property="og:image"/>
-<meta content="1200" property="og:image:width"/>
-<meta content="630" property="og:image:height"/>
-<meta content="OUPOS POS 系統介面與免費版、Plus、Pro 三種方案" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="OUPOS｜餐飲 POS 收銀系統" name="twitter:title"/>
-<meta content="OUPOS 餐飲 POS 系統：免費版 NT$0，支援 POS 結帳、庫存管理、員工帳號及離線使用；Plus NT$259／月，Pro NT$599／月。提供多機作業、手機報表、會員與線上點餐，並可加購金流和 Uber Eats 串接。" name="twitter:description"/>
-<meta content="https://oupos.app/assets/og-oupos.png" name="twitter:image"/>
-<title>OUPOS｜餐飲 POS 收銀系統</title>
-<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="styles.css?v=20261021c" rel="stylesheet"/>
-<link href="pos-demo.css?v=20261021c" rel="stylesheet"/>
-<link href="pages.css?v=20261021c" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://oupos.app/#organization","name":"OUPOS","url":"https://oupos.app/","logo":"https://oupos.app/assets/favicon.svg","email":"support@oupos.app","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"support@oupos.app","availableLanguage":["zh-Hant"]},"sameAs":["https://line.me/R/ti/p/%40183fjvbn"]},{"@type":"WebSite","@id":"https://oupos.app/#website","name":"OUPOS","url":"https://oupos.app/","inLanguage":"zh-Hant-TW","publisher":{"@id":"https://oupos.app/#organization"}},{"@type":"SoftwareApplication","@id":"https://oupos.app/#software","name":"OUPOS","alternateName":"OUPOS POS","description":"OUPOS 餐飲 POS 系統：免費版 NT$0，支援 POS 結帳、庫存管理、員工帳號及離線使用；Plus NT$259／月，Pro NT$599／月。提供多機作業、手機報表、會員與線上點餐，並可加購金流和 Uber Eats 串接。","url":"https://oupos.app/","image":"https://oupos.app/assets/og-oupos.png","applicationCategory":"BusinessApplication","operatingSystem":"iPadOS","inLanguage":"zh-Hant-TW","publisher":{"@id":"https://oupos.app/#organization"},"offers":{"@type":"Offer","name":"OUPOS 免費版","price":"0","priceCurrency":"TWD","url":"https://oupos.app/pricing"}},{"@type":"OfferCatalog","@id":"https://oupos.app/#plans","name":"OUPOS POS 版本與價格","url":"https://oupos.app/pricing","itemListElement":[{"@type":"Offer","name":"OUPOS 免費版","price":"0","priceCurrency":"TWD","url":"https://oupos.app/pricing#plan-free","description":"POS 結帳、庫存管理、員工帳號、離線使用"},{"@type":"Offer","name":"OUPOS Plus","price":"259","priceCurrency":"TWD","url":"https://oupos.app/pricing#plan-plus","priceSpecification":{"@type":"UnitPriceSpecification","price":"259","priceCurrency":"TWD","billingDuration":"P1M"},"description":"免費版基本功能（需連網）、多機作業、多台出單機、手機報表、設備部署設定、操作教學、專屬客服"},{"@type":"Offer","name":"OUPOS Pro","price":"599","priceCurrency":"TWD","url":"https://oupos.app/pricing#plan-pro","priceSpecification":{"@type":"UnitPriceSpecification","price":"599","priceCurrency":"TWD","billingDuration":"P1M"},"description":"Plus 全部功能、會員系統、線上點餐、桌邊 QR Code 點餐、設備部署設定、操作教學及專屬客服"}]},{"@type":"OfferCatalog","@id":"https://oupos.app/#addons","name":"OUPOS Plus 與 Pro 可加購模組","url":"https://oupos.app/pricing#addons","itemListElement":[{"@type":"Offer","name":"全支付金流整合模組","description":"POS 掃碼與線上付款；一次性加購","price":"500","priceCurrency":"TWD","url":"https://oupos.app/pricing#addons"},{"@type":"Offer","name":"LINE Pay 金流整合模組","description":"POS 掃碼與線上付款；一次性加購","price":"500","priceCurrency":"TWD","url":"https://oupos.app/pricing#addons"},{"@type":"Offer","name":"全支付與 LINE Pay 金流模組組合","description":"兩個金流模組合購一次性收費","price":"800","priceCurrency":"TWD","url":"https://oupos.app/pricing#addons"},{"@type":"Offer","name":"Uber Eats 串接模組","description":"Plus 與 Pro 可加購，每月收費","price":"99","priceCurrency":"TWD","priceSpecification":{"@type":"UnitPriceSpecification","price":"99","priceCurrency":"TWD","billingDuration":"P1M"},"url":"https://oupos.app/pricing#addons"}]},{"@type":"FAQPage","@id":"https://oupos.app/#faq-schema","mainEntity":[{"@type":"Question","name":"OUPOS 是什麼？","acceptedAnswer":{"@type":"Answer","text":"OUPOS 是為餐飲門市打造的 POS 系統。免費版提供 POS 點餐結帳、庫存管理、員工帳號和離線使用；Plus 和 Pro 則提供多機作業與進階營運功能。"}},{"@type":"Question","name":"OUPOS 三種版本的價格是多少？","acceptedAnswer":{"@type":"Answer","text":"免費版 NT$0；Plus 版本 NT$259／月；Pro 版本 NT$599／月。金流和 Uber Eats 串接模組可於 Plus、Pro 加購。"}},{"@type":"Question","name":"免費版、Plus 與 Pro 有什麼差別？","acceptedAnswer":{"@type":"Answer","text":"免費版包含 POS 結帳、庫存管理、員工帳號與離線使用。Plus 包含免費版所有基本功能，改為需連網使用，並增加多機作業、多台出單機、手機報表、設備部署設定、操作教學及專屬客服。Pro 包含 Plus 全部功能，再增加會員系統、線上點餐與桌邊 QR Code 點餐。"}},{"@type":"Question","name":"OUPOS 哪個版本可以離線使用？","acceptedAnswer":{"@type":"Answer","text":"免費版可以離線使用。Plus 與 Pro 均需連接網際網路使用，雖包含免費版的基本功能，但不提供免費版的離線使用模式。"}},{"@type":"Question","name":"Plus 和 Pro 包含哪些專屬服務？","acceptedAnswer":{"@type":"Answer","text":"Plus 與 Pro 均包含設備部署與設定、操作教學以及專屬客服。"}},{"@type":"Question","name":"全支付與 LINE Pay 模組如何收費？","acceptedAnswer":{"@type":"Answer","text":"Plus、Pro 可加購全支付或 LINE Pay 金流模組，支援 POS 掃碼與線上付款整合。單個模組 NT$500（一次性），兩個模組合購 NT$800（一次性）。第三方金流服務費另計。"}},{"@type":"Question","name":"Uber Eats 串接費用是多少？","acceptedAnswer":{"@type":"Answer","text":"Plus、Pro 可加購 Uber Eats 串接模組，每月 NT$99；此為 OUPOS 模組費用，不包含 Uber Eats 平台本身的服務費。"}},{"@type":"Question","name":"OUPOS 支援哪些裝置？","acceptedAnswer":{"@type":"Answer","text":"OUPOS 的主要 POS 操作介面以 iPad 橫向使用為設計核心。Plus、Pro 可多機作業並支援多台出單機，也可使用手機報表。"}},{"@type":"Question","name":"如何查看 OUPOS 的結帳與訂單流程？","acceptedAnswer":{"@type":"Answer","text":"首頁的「每一步，都看得見」展示區，依序呈現商品選擇、加入購物車、調整配料、現金結帳、線上訂單與營運報表。"}}]}]}</script>
-<script defer="" src="app.js?v=20261021c"></script>
-<link rel="stylesheet" href="/apple-ui.css?v=20261021-apple4">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OUPOS｜餐飲店的 iPad 收銀與線上點餐系統</title>
+<meta name="description" content="餐飲店用的 iPad 收銀與線上點餐系統。桌邊掃碼、外帶、外送和店內點餐都進同一台 iPad，還有會員點數、優惠券與營業報表。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#89a6c2">
+<link rel="canonical" href="https://oupos.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OUPOS">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="OUPOS｜餐飲店的 iPad 收銀與線上點餐系統">
+<meta property="og:description" content="餐飲店用的 iPad 收銀與線上點餐系統。桌邊掃碼、外帶、外送和店內點餐都進同一台 iPad，還有會員點數、優惠券與營業報表。">
+<meta property="og:url" content="https://oupos.app/">
+<meta property="og:image" content="https://oupos.app/assets/og-oupos.png?v=20261230">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OUPOS iPad 收銀與線上點餐">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css?v=20261230">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://oupos.app/#organization", "name": "OUPOS", "url": "https://oupos.app/", "logo": "https://oupos.app/assets/favicon.svg", "email": "support@oupos.app", "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "support@oupos.app", "availableLanguage": ["zh-Hant"]}, "sameAs": ["https://line.me/R/ti/p/%40183fjvbn"]}, {"@type": "WebSite", "@id": "https://oupos.app/#website", "name": "OUPOS", "url": "https://oupos.app/", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://oupos.app/#organization"}}, {"@type": "SoftwareApplication", "@id": "https://oupos.app/#software", "name": "OUPOS", "description": "餐飲店用的 iPad 收銀與線上點餐系統，包含桌邊掃碼、外帶、外送、會員點數與營業報表。", "url": "https://oupos.app/", "image": "https://oupos.app/assets/og-oupos.png?v=20261230", "applicationCategory": "BusinessApplication", "operatingSystem": "iPadOS", "inLanguage": "zh-Hant-TW", "publisher": {"@id": "https://oupos.app/#organization"}}]}</script>
+<script defer src="/site.js?v=20261230"></script>
 </head>
-<body class="apple-redesign">
-<svg aria-hidden="true" class="icon-sprite" xmlns="http://www.w3.org/2000/svg">
-<symbol id="i-arrow" viewbox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"></path></symbol>
-<symbol id="i-arrow-up" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></symbol>
-<symbol id="i-chevron" viewbox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></symbol>
-<symbol id="i-check" viewbox="0 0 24 24"><path d="m4 12 5 5L20 6"></path></symbol>
-<symbol id="i-plus" viewbox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></symbol>
-<symbol id="i-x" viewbox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"></path></symbol>
-<symbol id="i-menu" viewbox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></symbol>
-<symbol id="i-appstore" viewbox="0 0 24 24"><path d="m11 4 9 15M14 4 5 19m-1-5h16" stroke-width="2.7"></path></symbol>
-<symbol id="i-cart" viewbox="0 0 24 24"><circle cx="9" cy="20" r="1"></circle><circle cx="19" cy="20" r="1"></circle><path d="M2 3h2l3 13h13l2-9H5"></path></symbol>
-<symbol id="i-grid" viewbox="0 0 24 24"><rect height="7" rx="1" width="7" x="3" y="3"></rect><rect height="7" rx="1" width="7" x="14" y="3"></rect><rect height="7" rx="1" width="7" x="3" y="14"></rect><rect height="7" rx="1" width="7" x="14" y="14"></rect></symbol>
-<symbol id="i-scan" viewbox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M5 12h14"></path></symbol>
-<symbol id="i-globe" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c-4 5-4 13 0 18m0-18c4 5 4 13 0 18"></path></symbol>
-<symbol id="i-chart" viewbox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 6-7"></path></symbol>
-<symbol id="i-settings" viewbox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.2 15.3a8 8 0 0 0 .4-2l1.8-1.3-1.8-3.1-2.1.6a8 8 0 0 0-1.7-1L15.3 6h-3.6l-.5 2.5a8 8 0 0 0-1.7 1l-2.1-.6L5.6 12l1.8 1.3a8 8 0 0 0 .4 2l-1 1.9 2.6 2.6 1.9-1a8 8 0 0 0 2 .4l1.3 1.8 3.1-1.8-.6-2.1a8 8 0 0 0 1-1.7l2.5-.5z" transform="translate(-2 -1) scale(1.08)"></path></symbol>
-<symbol id="i-code" viewbox="0 0 24 24"><path d="m8 5-6 7 6 7m8-14 6 7-6 7m-3-16-3 18"></path></symbol>
-<symbol id="i-coins" viewbox="0 0 24 24"><rect height="13" rx="2" width="18" x="3" y="6"></rect><circle cx="12" cy="12.5" r="3"></circle></symbol>
-<symbol id="i-clock" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l4 2"></path></symbol>
-<symbol id="i-spark" viewbox="0 0 24 24"><path d="m12 2 2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z"></path></symbol>
-</svg>
-<a class="skip-link" href="#main">跳至主要內容</a>
-<div class="global-nav" id="global-top"><div class="global-nav-inner">
-<a aria-label="OUPOS 首頁" class="global-mark" href="/">OUPOS</a>
-<nav aria-label="全站導覽" class="global-nav-links"><a href="/">概覽</a><a href="/#features">產品功能</a><a href="/pricing">報價方案</a><a href="/faq">常見問題</a><a href="mailto:support@oupos.app">聯絡我們</a></nav>
-<details class="global-mobile"><summary aria-label="展開網站選單"><span></span><span></span></summary><nav aria-label="行動版網站選單"><a href="/">概覽</a><a href="/#features">產品功能</a><a href="/pricing">報價方案</a><a href="/faq">常見問題</a><a href="mailto:support@oupos.app">聯絡我們</a></nav></details>
-</div></div><header class="product-nav" id="top"><div class="product-nav-inner"><a class="product-nav-name" href="/">OUPOS</a><nav aria-label="OUPOS 導覽" class="product-nav-right"><a class="product-nav-link" href="/#features">產品功能</a><a class="product-nav-link" href="/faq">FAQ</a><a class="product-nav-link" href="/pricing">報價</a><a class="pill pill-small" href="/pricing">查看方案</a></nav></div></header>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="wrap bar">
+<a class="mark" href="/">OUPOS</a>
+<nav aria-label="主選單"><a href="/#features">功能</a><a href="/pricing">方案</a><a href="/faq">常見問題</a></nav>
+<a class="in" href="https://merchant.oupos.app">商家登入</a>
+<a class="btn" href="https://line.me/R/ti/p/%40183fjvbn">LINE 詢問</a>
+</div></header>
 <main id="main">
-<section aria-labelledby="hero-title" class="hero section-tile" id="overview">
-<div class="hero-intro reveal"><h1 id="hero-title">OUPOS<br/><span>把好用，做到每一步。</span></h1><p>專為經營者打造的 POS 系統。<br/>點餐、收款、接單與報表，一切自然流暢。</p><div class="cta-row"><a class="pill" href="#download">免費下載 <svg class="icon"><use href="#i-chevron"></use></svg></a><a class="text-link" href="#cinema">進一步了解 <svg class="icon"><use href="#i-chevron"></use></svg></a></div></div>
-<div aria-label="OUPOS iPad POS 展示畫面" class="hero-product reveal"><div class="tablet-device hero-tablet"><div aria-hidden="true" class="tablet-camera"></div><div class="hero-app-crop"><div class="pos-app" id="hero-pos"></div></div></div></div>
-<a class="scroll-indicator" href="#cinema">往下滑動，看看 OUPOS 有多順手 <span aria-hidden="true">↓</span></a>
-</section>
-<section aria-labelledby="intro-title" class="intro-band section-tile"><p class="eyebrow reveal">一切，從操作開始。</p><h2 class="reveal" id="intro-title">好的 POS，不該讓你<br/><span>多花一秒思考。</span></h2><p class="reveal">大而清楚的操作區域、直覺的流程、隨時掌握的購物車。<br/>讓每天重複上百次的動作，都變得輕鬆。</p></section>
-<section aria-labelledby="cinema-title" class="cinema-section" id="cinema">
-<div class="cinema-heading"><p class="eyebrow">SCROLL TO EXPLORE</p><h2 id="cinema-title">每一步，都看得見。</h2><p>繼續往下捲動，OUPOS 會跟著你完成一筆訂單。</p></div>
-<div class="story-track" data-scene="0" id="story-track">
-<div class="story-sticky">
-<div class="story-inner">
-<div aria-atomic="true" aria-live="polite" class="story-copy">
-<span class="story-index"><span id="story-number">01</span> / 06</span>
-<div class="story-wording" id="story-wording"><p class="story-kicker" id="story-kicker">快速點餐</p><h3 id="story-title">點一下，<br/>就加入購物車。</h3><p id="story-description">商品分類與購物車同時呈現。不必在頁面間來回跳轉。</p></div>
-<div aria-label="操作展示進度" aria-valuemax="6" aria-valuemin="1" aria-valuenow="1" class="story-meter" id="story-progressbar" role="progressbar"><span id="story-progress-fill"></span></div>
-<div class="story-controls"><button aria-label="上一個操作步驟" id="story-prev" type="button"><span>←</span></button><button aria-label="下一個操作步驟" id="story-next" type="button"><span>→</span></button><small>捲動或使用方向鍵探索</small></div>
-</div>
-<div class="story-product"><div class="tablet-device story-tablet"><div aria-hidden="true" class="tablet-camera"></div><div aria-label="OUPOS POS 商品分類與商品網格" class="story-screen-slot" id="story-screen" role="img"><img alt="" aria-hidden="true" class="story-frame is-current" data-scene="0" decoding="async" height="570" loading="eager" src="assets/tour-01.webp?v=20261021b" width="1040"/><img alt="" aria-hidden="true" class="story-frame" data-scene="1" decoding="async" height="570" loading="eager" src="assets/tour-02.webp?v=20261021b" width="1040"/><img alt="" aria-hidden="true" class="story-frame" data-scene="2" decoding="async" height="570" loading="eager" src="assets/tour-03.webp?v=20261021b" width="1040"/><img alt="" aria-hidden="true" class="story-frame" data-scene="3" decoding="async" height="570" loading="eager" src="assets/tour-04.webp?v=20261021b" width="1040"/><img alt="" aria-hidden="true" class="story-frame" data-scene="4" decoding="async" height="570" loading="eager" src="assets/tour-05.webp?v=20261021b" width="1040"/><img alt="" aria-hidden="true" class="story-frame" data-scene="5" decoding="async" height="570" loading="eager" src="assets/tour-06.webp?v=20261021b" width="1040"/></div></div><div aria-hidden="true" class="story-background-word">OUPOS</div></div>
-</div>
-<div class="story-bottom"><span>OUPOS / PRODUCT TOUR</span><span>每一步操作，都自在順手</span></div>
-</div>
-</div>
-</section>
-<section aria-labelledby="features-title" class="wide-tile tile-dark feature-focus" id="features"><div class="focus-copy reveal"><p class="eyebrow">所有重要的功能，一次到位。</p><h2 id="features-title">小小一台 iPad。<br/>掌握整間店。</h2><p>從現場到線上，從下單到統計。資訊在該出現的位置，操作就在指尖。</p><a class="text-link on-dark" href="#cinema">探索操作 <svg class="icon"><use href="#i-chevron"></use></svg></a></div><div class="feature-grid"><article class="feature-card reveal"><span class="feature-icon"><svg class="icon"><use href="#i-cart"></use></svg></span><h3>三欄快速點餐</h3><p>分類、商品、購物車同時顯示，配料直接操作。</p><span class="feature-no">01</span></article><article class="feature-card reveal"><span class="feature-icon"><svg class="icon"><use href="#i-coins"></use></svg></span><h3>清楚的現金找零</h3><p>數字鍵盤輸入實收，立即呈現找零或尚差金額。</p><span class="feature-no">02</span></article><article class="feature-card reveal"><span class="feature-icon"><svg class="icon"><use href="#i-globe"></use></svg></span><h3>線上訂單管理</h3><p>待處理訂單、商品明細與接單動作集中呈現。</p><span class="feature-no">03</span></article><article class="feature-card reveal"><span class="feature-icon"><svg class="icon"><use href="#i-chart"></use></svg></span><h3>營業分析報表</h3><p>查看營業額、訂單數、各付款方式與訂單詳情。</p><span class="feature-no">04</span></article></div></section>
-<section class="statement section-tile"><p class="eyebrow reveal">OUPOS，為日常而設計。</p><h2 class="reveal">專注每一筆訂單。<br/><span>其餘的，交給更順手的工具。</span></h2></section>
-<section aria-labelledby="pricing-title" class="pricing-section section-tile" id="pricing">
-<div class="section-head reveal"><p class="eyebrow">OUPOS PLANS &amp; PRICING</p><h2 id="pricing-title">一間店到多台設備，<br/>都有適合的 OUPOS。</h2><p>免費開始，隨著門市需求升級。<br/>Plus 與 Pro 提供設備部署設定、操作教學及專屬客服。</p></div>
-<div class="pricing-grid">
-<article aria-labelledby="plan-free-title" class="plan-card reveal" id="plan-free">
-<div class="plan-top"><span class="plan-kicker">01 / FREE</span><h3 id="plan-free-title">免費版</h3><p>不需要網路，也能完成日常門市收銀。</p></div>
-<div class="plan-price"><strong>NT$0</strong><span>免費使用</span></div><div class="plan-divider"></div>
-<ul><li>POS 點餐與結帳</li><li>商品庫存管理</li><li>員工帳號管理</li><li>離線使用</li></ul>
-<a class="pill plan-cta" href="#download">取得免費版 <svg class="icon"><use href="#i-chevron"></use></svg></a>
-<small>適合希望自行設定設備、單機離線營運的門市。</small>
-</article>
-<article aria-labelledby="plan-plus-title" class="plan-card plan-featured reveal" id="plan-plus">
-<div class="plan-top"><span class="plan-kicker">02 / PLUS</span><h3 id="plan-plus-title">Plus 版本</h3><p>多台設備同時作業，營運資訊隨時掌握。</p></div>
-<div class="plan-price"><strong>NT$259 <span class="price-period">/ 月</span></strong><span>需連接網際網路</span></div><div class="plan-divider"></div>
-<ul><li>包含免費版的所有功能</li><li>多機作業</li><li>支援多台出單機</li><li>手機報表</li><li>設備部署與設定</li><li>操作教學、專屬客服</li><li>可加購金流與 Uber Eats 模組</li></ul>
-<a class="pill plan-cta" href="#download">選擇 Plus <svg class="icon"><use href="#i-chevron"></use></svg></a>
-<small>Plus 為連網使用版本，不提供離線營運模式。</small>
-</article>
-<article aria-labelledby="plan-pro-title" class="plan-card reveal" id="plan-pro">
-<div class="plan-top"><span class="plan-kicker">03 / PRO</span><h3 id="plan-pro-title">Pro 版本</h3><p>現場結帳、會員經營與線上點餐，全面整合。</p></div>
-<div class="plan-price"><strong>NT$599 <span class="price-period">/ 月</span></strong><span>需連接網際網路</span></div><div class="plan-divider"></div>
-<ul><li>包含 Plus 版本的所有功能</li><li>會員系統</li><li>線上點餐</li><li>桌邊 QR Code 掃碼點餐</li><li>設備部署與設定</li><li>操作教學、專屬客服</li><li>可加購金流與 Uber Eats 模組</li></ul>
-<a class="pill pill-outline plan-cta" href="#download">選擇 Pro <svg class="icon"><use href="#i-chevron"></use></svg></a>
-<small>Pro 為連網使用版本，適合需要線上服務的門市。</small>
-</article>
-</div>
-<div class="comparison reveal"><div class="comparison-head"><h3>三個版本，功能一目了然。</h3><p>價格均為新臺幣；Plus、Pro 按月計費。加購模組另計。</p></div>
-<div class="table-scroll"><table class="comparison-table"><thead><tr><th scope="col">功能與服務</th><th scope="col">免費版</th><th scope="col">Plus 版本</th><th scope="col">Pro 版本</th></tr></thead><tbody>
-<tr><th scope="row">方案價格</th><td>NT$0</td><td>NT$259／月</td><td>NT$599／月</td></tr>
-<tr><th scope="row">POS 點餐與結帳</th><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">商品庫存管理</th><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">員工帳號</th><td>✓</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">連線需求</th><td>可離線使用</td><td>需連網</td><td>需連網</td></tr>
-<tr><th scope="row">多機作業</th><td>—</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">多台出單機</th><td>—</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">手機報表</th><td>—</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">會員系統</th><td>—</td><td>—</td><td>✓</td></tr>
-<tr><th scope="row">線上點餐</th><td>—</td><td>—</td><td>✓</td></tr>
-<tr><th scope="row">桌邊 QR Code 點餐</th><td>—</td><td>—</td><td>✓</td></tr>
-<tr><th scope="row">設備部署與設定</th><td>自行設定</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">操作教學</th><td>—</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">專屬客服</th><td>—</td><td>✓</td><td>✓</td></tr>
-<tr><th scope="row">金流模組加購</th><td>—</td><td>可加購</td><td>可加購</td></tr>
-<tr><th scope="row">Uber Eats 串接</th><td>—</td><td>可加購</td><td>可加購</td></tr>
-</tbody></table></div></div>
-<div aria-labelledby="addons-title" class="addons" id="addons">
-<div class="section-head reveal addons-heading">
-<p class="eyebrow">OPTIONAL ADD-ONS</p>
-<h3 id="addons-title">模組自由加購。</h3>
-<p>為 Plus 與 Pro 加上更多能力。依照門市需求選擇，費用一目了然。</p>
-</div>
-<div class="addon-grid">
-<article aria-labelledby="addon-pxpay-title" class="plan-card addon-plan reveal" id="addon-pxpay">
-<div class="plan-top"><span class="plan-kicker">01 / PAYMENT</span>
-<h3 id="addon-pxpay-title">全支付</h3>
-<p>POS 掃碼與線上付款整合，讓顧客用熟悉的方式完成付款。</p>
-</div>
-<div class="plan-price"><strong>NT$500 <span class="price-period">／一次</span></strong><span>一次性模組費用</span></div>
-<div class="plan-divider"></div>
-<ul><li>POS 掃碼收款</li><li>線上付款串接</li><li>Plus、Pro 皆可加購</li></ul>
-<small>第三方金流手續費另計。</small>
-</article>
-<article aria-labelledby="addon-linepay-title" class="plan-card addon-plan reveal" id="addon-linepay">
-<div class="plan-top"><span class="plan-kicker">02 / PAYMENT</span>
-<h3 id="addon-linepay-title">LINE Pay</h3>
-<p>整合門市掃碼收款與線上付款，讓結帳流程更順手。</p>
-</div>
-<div class="plan-price"><strong>NT$500 <span class="price-period">／一次</span></strong><span>一次性模組費用</span></div>
-<div class="plan-divider"></div>
-<ul><li>POS 掃碼收款</li><li>線上付款串接</li><li>Plus、Pro 皆可加購</li></ul>
-<small>第三方金流手續費另計。</small>
-</article>
-<article aria-labelledby="addon-ubereats-title" class="plan-card addon-plan reveal" id="addon-ubereats">
-<div class="plan-top"><span class="plan-kicker">03 / DELIVERY</span>
-<h3 id="addon-ubereats-title">Uber Eats</h3>
-<p>串接外送平台訂單，減少多個後台來回切換。</p>
-</div>
-<div class="plan-price"><strong>NT$99 <span class="price-period">／月</span></strong><span>按月訂閱</span></div>
-<div class="plan-divider"></div>
-<ul><li>Uber Eats 訂單串接</li><li>門市訂單集中處理</li><li>Plus、Pro 皆可加購</li></ul>
-<small>外送平台服務費與抽成另計。</small>
-</article>
-</div>
-<div class="addon-bundle-bar reveal" id="addon-payments">
-<div class="addon-bundle-copy"><span class="plan-kicker">PAYMENT BUNDLE</span><h4>兩個金流模組，一起更划算。</h4><p>全支付 + LINE Pay，一次加購兩個付款模組。</p></div>
-<div class="addon-bundle-price"><strong>NT$800</strong><span>合購一次性費用</span></div>
-</div>
-<p class="addon-bottom-note">Plus、Pro 均包含設備部署設定、操作教學與專屬客服；模組費用另計。</p>
-</div>
-</section>
-<section aria-labelledby="opensource-title" class="opensource-section tile-dark section-tile" id="opensource"><div class="open-copy reveal"><p class="eyebrow">OPEN SOURCE. OPEN POSSIBILITIES.</p><h2 id="opensource-title">現在免費。<br/><span>也開放更多可能。</span></h2><p>OUPOS 目前採免費開源方式提供。讓更多門市能探索適合自己的工具，也讓改善從分享開始。</p><div class="cta-row"><a class="pill pill-light" href="#download">取得 OUPOS <svg class="icon"><use href="#i-chevron"></use></svg></a><a class="text-link on-dark" href="#download">查看原始碼 <svg class="icon"><use href="#i-chevron"></use></svg></a></div></div><div aria-hidden="true" class="open-symbol">o<span>u</span>pos.</div></section>
-<section aria-labelledby="faq-title" class="faq-section section-tile" id="faq"><div class="faq-container"><div class="section-head reveal"><p class="eyebrow">OUPOS FAQ</p><h2 id="faq-title">常見問題。</h2></div><div class="faq-list reveal"><details><summary>OUPOS 是什麼？ <span aria-hidden="true">＋</span></summary><p>OUPOS 是為餐飲門市打造的 POS 系統。免費版提供 POS 點餐結帳、庫存管理、員工帳號和離線使用；Plus 和 Pro 則提供多機作業與進階營運功能。</p></details><details><summary>OUPOS 三種版本的價格是多少？ <span aria-hidden="true">＋</span></summary><p>免費版 NT$0；Plus 版本 NT$259／月；Pro 版本 NT$599／月。金流和 Uber Eats 串接模組可於 Plus、Pro 加購。</p></details><details><summary>免費版、Plus 與 Pro 有什麼差別？ <span aria-hidden="true">＋</span></summary><p>免費版包含 POS 結帳、庫存管理、員工帳號與離線使用。Plus 包含免費版所有基本功能，改為需連網使用，並增加多機作業、多台出單機、手機報表、設備部署設定、操作教學及專屬客服。Pro 包含 Plus 全部功能，再增加會員系統、線上點餐與桌邊 QR Code 點餐。</p></details><details><summary>OUPOS 哪個版本可以離線使用？ <span aria-hidden="true">＋</span></summary><p>免費版可以離線使用。Plus 與 Pro 均需連接網際網路使用，雖包含免費版的基本功能，但不提供免費版的離線使用模式。</p></details><details><summary>Plus 和 Pro 包含哪些專屬服務？ <span aria-hidden="true">＋</span></summary><p>Plus 與 Pro 均包含設備部署與設定、操作教學以及專屬客服。</p></details><details><summary>全支付與 LINE Pay 模組如何收費？ <span aria-hidden="true">＋</span></summary><p>Plus、Pro 可加購全支付或 LINE Pay 金流模組，支援 POS 掃碼與線上付款整合。單個模組 NT$500（一次性），兩個模組合購 NT$800（一次性）。第三方金流服務費另計。</p></details><details><summary>Uber Eats 串接費用是多少？ <span aria-hidden="true">＋</span></summary><p>Plus、Pro 可加購 Uber Eats 串接模組，每月 NT$99；此為 OUPOS 模組費用，不包含 Uber Eats 平台本身的服務費。</p></details><details><summary>OUPOS 支援哪些裝置？ <span aria-hidden="true">＋</span></summary><p>OUPOS 的主要 POS 操作介面以 iPad 橫向使用為設計核心。Plus、Pro 可多機作業並支援多台出單機，也可使用手機報表。</p></details><details><summary>如何查看 OUPOS 的結帳與訂單流程？ <span aria-hidden="true">＋</span></summary><p>首頁的「每一步，都看得見」展示區，依序呈現商品選擇、加入購物車、調整配料、現金結帳、線上訂單與營運報表。</p></details></div></div><p class="faq-more-link"><a class="text-link" href="/faq">閱讀更多常見問題 <span aria-hidden="true">›</span></a></p>
-</section>
-<section aria-labelledby="apple-contact-title" class="apple-contact" id="contact"><div class="apple-content">
-<p class="apple-eyebrow">CONTACT OUPOS</p><h2 id="apple-contact-title">有問題，就找我們。</h2>
-<p class="apple-contact-lead">從方案選擇到設備部署，歡迎直接與 OUPOS 聯絡。</p>
-<div class="apple-contact-methods">
-<a class="apple-contact-method" href="mailto:support@oupos.app"><span class="apple-contact-label">電子郵件</span><strong>support@oupos.app</strong><span aria-hidden="true" class="apple-arrow">↗</span></a>
-<a class="apple-contact-method" href="https://line.me/R/ti/p/%40183fjvbn" rel="noopener noreferrer" target="_blank"><span class="apple-contact-label">LINE 官方帳號</span><strong>@183fjvbn</strong><span aria-hidden="true" class="apple-arrow">↗</span></a>
-</div></div></section>
-<section aria-labelledby="download-title" class="download-section section-tile" id="download"><div class="reveal"><p class="eyebrow">GET STARTED</p><h2 id="download-title">讓下一筆訂單，<br/>從這裡開始。</h2><p>取得 OUPOS，開始使用適合門市的 POS 方案。</p><div class="cta-row download-ctas"><a class="pill" data-external="appStore" href="#download"><svg class="icon"><use href="#i-appstore"></use></svg> App Store 下載 <svg class="icon"><use href="#i-chevron"></use></svg></a><a class="pill pill-outline" data-external="github" href="#download"><svg class="icon"><use href="#i-code"></use></svg> GitHub 原始碼 <svg class="icon"><use href="#i-chevron"></use></svg></a></div></div></section>
+<section class="hero"><div class="wrap">
+<div class="say"><h1>從點餐到收班，<br>都在這台 iPad</h1>
+<p class="lead">OUPOS 是餐飲店用的收銀與線上點餐系統。桌邊掃碼、外帶、外送和店內點餐，都進同一台 iPad。</p>
+<a class="btn" href="https://line.me/R/ti/p/%40183fjvbn">用 LINE 聯絡我們</a></div>
+<div class="ipad"><img src="/assets/ipad-order.webp" width="1800" height="1241" alt="OUPOS iPad 收銀畫面：左邊是菜單與加料，右邊是購物車，上方通知有一張桌邊掃碼的新訂單" fetchpriority="high"></div>
+</div></section>
+
+<section><div class="wrap try">
+<div><h2>點一份看看，<br>單就印出來</h2>
+<p class="lead">顧客送出訂單後，店裡的出單機會印出這張單。桌號、餐點、加料和付款狀態都在上面。</p>
+<div class="ways" role="group" aria-label="點餐方式"><button type="button" data-way="table" aria-pressed="true">桌邊掃碼</button><button type="button" data-way="takeout" aria-pressed="false">外帶</button></div>
+<div class="dishes"><button type="button" data-dish="noodle"><b>招牌牛肉麵<br><span style="font-weight:400">NT$180</span></b><img src="/assets/food-noodles.svg" alt="" width="100" height="84"></button><button type="button" data-dish="hotpot"><b>番茄牛肉麵<br><span style="font-weight:400">NT$190</span></b><img src="/assets/food-hotpot.svg" alt="" width="100" height="84"></button><button type="button" data-dish="snack"><b>滷味拼盤<br><span style="font-weight:400">NT$90</span></b><img src="/assets/food-snacks.svg" alt="" width="100" height="84"></button><button type="button" data-dish="tea"><b>紅茶<br><span style="font-weight:400">NT$30</span></b><img src="/assets/food-drinks.svg" alt="" width="100" height="84"></button></div>
+<button type="button" class="clear">清空</button></div>
+<div class="printer"><div class="slip" data-ui role="status" aria-label="出單機印出的單"><div class="shop">老張牛肉麵<br>中正店</div><div class="r"><mark>桌位點餐 桌號 A1</mark><span>0014</span></div><div class="r"><span>12/30 12:11</span><span>櫃檯付款</span></div><hr><div class="r"><span>招牌牛肉麵</span><span>x1</span><span>180</span></div><div class="opt">寬麵</div><div class="r"><span>滷味拼盤</span><span>x1</span><span>90</span></div><hr><div class="r sum"><span>合計</span><span>NT$270</span></div></div></div>
+</div></section>
+
+<section class="guests" id="features"><div class="wrap">
+<div><h2>顧客用自己的手機點</h2>
+<dl><div><dt>桌邊掃碼</dt><dd>掃桌上的 QR code 就能點，不用登入。桌號會自動帶進訂單。</dd></div>
+<div><dt>外帶</dt><dd>選好取餐時間，也能先預約。到店出示取餐 QR，店員一掃就知道是哪一單。</dd></div>
+<div><dt>外送</dt><dd>由店家自己送。你設定距離和運費，顧客可以在地圖上選位置，也看得到餐點是否已出發。</dd></div>
+<div><dt>付款</dt><dd>到櫃檯付，或用 LINE Pay 先付。</dd></div></dl></div>
+<div class="phones"><img src="/assets/app-menu.webp" width="640" height="1391" loading="lazy" alt="手機上的店家菜單，可以看餐點、價格與營業時間"><img src="/assets/app-checkout.webp" width="640" height="1391" loading="lazy" alt="手機結帳畫面，可以選外帶或外送"><img src="/assets/app-pickup.webp" width="640" height="1391" loading="lazy" alt="手機訂單畫面，顯示店家已接單與取餐 QR code"></div>
+</div></section>
+
+<section class="work"><div class="wrap">
+<div class="head"><h2>忙的時候，<br>單子不會漏</h2><p class="lead">新訂單進來，iPad 會響鈴，直到有人處理。要自動接單或逐張確認，由你決定。</p></div>
+<div class="show"><div><img src="/assets/ipad-waiting.webp" width="1300" height="749" loading="lazy" alt="iPad 上的待接訂單，列出桌號、餐點、備註與金額，可以收款、拒單或接單"></div>
+<ul><li><h3>忙不過來，先暫停</h3>線上點餐、外送和盡快取餐，各有一個開關。</li><li><h3>賣完，馬上停售</h3>iPad 和顧客的點餐頁一起更新。</li><li><h3>收款不混亂</h3>現金、刷卡和 LINE Pay 分開記錄，退款要有權限的人核准。</li><li><h3>收班對得上</h3>點完錢櫃輸入金額，有差額會請店員寫原因。</li></ul></div>
+</div></section>
+
+<section class="back"><div class="wrap">
+<div class="pic"><img src="/assets/merchant-member.webp" width="836" height="603" loading="lazy" alt="商家看到的會員畫面，顯示 228 點，可以調整點數或發送優惠券"></div>
+<div><h2>讓客人想再來</h2><p class="lead">顧客出示會員條碼就能集點，線上和店內的消費記在一起。</p>
+<ul><li><h3>點數規則自己訂</h3>消費多少得一點、幾點折一元，都由你設定。</li><li><h3>優惠券自動送</h3>可以送給新會員、壽星，或單筆消費達到金額的人。</li><li><h3>也能發券碼</h3>印在傳單或貼在社群，顧客輸入就能領。</li></ul></div>
+</div></section>
+
+<section class="sales"><div class="wrap">
+<div class="t"><h2>不在店裡，<br>也知道今天賣多少</h2><p class="lead">用手機或電腦打開商家後台，看營業額、訂單和各種付款方式的金額。有幾家分店，也能一起看。</p><a href="https://support.oupos.app/article/cloud-quick-start">看看怎麼開始使用</a></div>
+<div class="pic"><img src="/assets/merchant-report.webp" width="760" height="1261" loading="lazy" alt="手機上的營業報表，顯示一週淨額與每天的長條圖"></div>
+</div></section>
+
+<section><div class="wrap"><h2>兩種方案，<br>看你怎麼做生意</h2>
+<div class="plans"><div class="plan"><h3>Plus</h3><p>以店內點餐收銀為主的店</p><ul><li>iPad 點餐、結帳與收班</li><li>多台 iPad 和出單機一起用</li><li>菜單、售完與庫存管理</li><li>手機看報表</li></ul></div>
+<div class="plan"><h3>Pro</h3><p>要線上點餐和經營會員的店</p><ul><li>Plus 的所有功能</li><li>桌邊掃碼點餐</li><li>線上外帶與外送</li><li>會員、點數與優惠券</li></ul></div></div>
+<p class="after"><a class="more" href="/pricing">比較兩種方案</a></p></div></section>
 </main>
-<footer class="site-footer"><div class="footer-inner"><div class="footer-top"><a class="footer-logo" href="/">oupos<span>.</span></a><nav aria-label="頁尾導覽" class="footer-nav"><a href="/">首頁</a><a href="/#features">產品功能</a><a href="/pricing">報價方案</a><a href="/faq">FAQ</a><a href="/#opensource">免費開源</a><a href="https://support.oupos.app/article/privacy">隱私權政策</a><a href="https://support.oupos.app/article/terms">服務條款</a></nav></div><div class="footer-contact"><span>聯絡 OUPOS</span><a href="mailto:support@oupos.app">support@oupos.app</a><a href="https://line.me/R/ti/p/%40183fjvbn" rel="noopener noreferrer" target="_blank">LINE 官方帳號 @183fjvbn ↗</a></div><div class="footer-bottom"><span>© 2026 OUPOS</span><span>為餐飲門市打造的 POS 系統</span><a href="#top">回到頁首 ↑</a></div></div></footer>
-<dialog aria-labelledby="info-dialog-title" class="info-dialog" id="info-dialog"><button aria-label="關閉" class="dialog-close" id="dialog-close">×</button><p class="eyebrow">OUPOS</p><h2 id="info-dialog-title">正式連結尚未設定</h2><p id="info-dialog-body">請先設定連結。</p><button class="pill" id="dialog-ok" type="button">了解</button></dialog>
+<footer id="contact"><div class="wrap">
+<div class="reach"><h2>想在店裡用用看？<br>跟我們聊聊</h2>
+<div><p class="lead">告訴我們店名、有幾台設備，以及需要哪些功能。我們會協助設定設備，也會教店員怎麼用。</p>
+<a class="btn" href="https://line.me/R/ti/p/%40183fjvbn">用 LINE 聯絡我們</a>
+<p style="margin-top:18px">LINE 官方帳號 @183fjvbn<br><a href="mailto:support@oupos.app">support@oupos.app</a></p></div></div>
+<nav class="links" aria-label="其他連結"><a href="/pricing">方案</a><a href="/faq">常見問題</a><a href="https://support.oupos.app">使用說明</a><a href="https://order.oupos.app">我要點餐</a><a href="https://merchant.oupos.app">商家登入</a><a href="https://support.oupos.app/article/privacy">隱私權政策</a><a href="https://support.oupos.app/article/terms">服務條款</a><span style="padding:10px 0">© 2026 OUPOS</span></nav>
+</div><p class="name" aria-hidden="true">OUPOS</p></footer>
 </body>
 </html>
